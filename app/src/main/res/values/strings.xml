@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string-array name="platformaEntries">
+        <item>PS5</item>
+        <item>PS4</item>
+        <item>PS3</item>
+        <item>XBOX360</item>
+        <item>XBOX ONE</item>
+        <item>XBOX Series</item>
+        <item>Switch</item>
+        <item>PC</item>
+    </string-array>
+</resources>
